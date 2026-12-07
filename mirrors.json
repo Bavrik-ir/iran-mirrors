@@ -1,0 +1,56 @@
+[
+  {
+    "category": "npm",
+    "name": "Runflare",
+    "url": "https://mirror-npm.runflare.com",
+    "probe": "https://mirror-npm.runflare.com/is-number"
+  },
+  {
+    "category": "PyPI",
+    "name": "Runflare",
+    "url": "https://mirror-pypi.runflare.com/simple",
+    "probe": "https://mirror-pypi.runflare.com/simple/idna/"
+  },
+  {
+    "category": "Alpine APK",
+    "name": "ArvanCloud",
+    "url": "https://mirror.arvancloud.ir/alpine",
+    "probe": "https://mirror.arvancloud.ir/alpine/v3.23/main/x86_64/APKINDEX.tar.gz"
+  },
+  {
+    "category": "Ubuntu/Debian APT",
+    "name": "MobinHost Ubuntu",
+    "url": "https://mirror.mobinhost.com/ubuntu",
+    "probe": "https://mirror.mobinhost.com/ubuntu/dists/noble/InRelease"
+  },
+  {
+    "category": "Ubuntu/Debian APT",
+    "name": "Sindad Debian",
+    "url": "https://ir.debian.sindad.cloud/debian",
+    "probe": "https://ir.debian.sindad.cloud/debian/dists/trixie/InRelease"
+  },
+  {
+    "category": "Go Proxy",
+    "name": "Runflare",
+    "url": "https://mirror-go.runflare.com",
+    "probe": "https://mirror-go.runflare.com/golang.org/x/text/@v/v0.21.0.info"
+  },
+  {
+    "category": "Cargo (Rust)",
+    "name": "DevNeeds",
+    "url": "https://cargo.devneeds.ir",
+    "probe": "https://cargo.devneeds.ir/config.json"
+  },
+  {
+    "category": "Composer (PHP)",
+    "name": "Runflare",
+    "url": "https://mirror-composer.runflare.com",
+    "probe": "https://mirror-composer.runflare.com/packages.json"
+  },
+  {
+    "category": "Docker Hub Mirrors",
+    "name": "ArvanCloud",
+    "url": "https://docker.arvancloud.ir",
+    "probe": "https://docker.arvancloud.ir/v2/"
+  }
+]

@@ -1,0 +1,29 @@
+name: Daily mirror check
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mirror-status-main
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/check-mirrors.mjs --source github-actions
+      - name: Commit updated status
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name Bavrik
+          git config user.email hello@bavrik.ir
+          git add README.md
+          git commit -m "Update mirror status"
+          git push origin HEAD:main
