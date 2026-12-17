@@ -22,8 +22,8 @@ jobs:
           if git diff --quiet -- README.md; then
             exit 0
           fi
-          git config user.name Bavrik
-          git config user.email hello@bavrik.ir
+          git config user.name arsamadineh
+          git config user.email 151878448+arsamadineh@users.noreply.github.com
           git add README.md
           git commit -m "Update mirror status"
           git push origin HEAD:main
