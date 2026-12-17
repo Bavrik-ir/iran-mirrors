@@ -15,19 +15,19 @@ Bavrik configures fast package mirrors automatically on every build.
 
 <!-- MIRRORS:START -->
 
-Checked 2026-12-16 UTC from GitHub Actions.
+Checked 2026-12-17 UTC from GitHub Actions.
 
 | Category | Mirror | Status | Latency (ms) |
 | --- | --- | --- | ---: |
-| npm | Runflare <https://mirror-npm.runflare.com> | Reachable | 1083 |
-| PyPI | Runflare <https://mirror-pypi.runflare.com/simple> | Reachable | 1166 |
-| Alpine APK | ArvanCloud <https://mirror.arvancloud.ir/alpine> | Reachable | 1727 |
-| Ubuntu/Debian APT | MobinHost Ubuntu <https://mirror.mobinhost.com/ubuntu> | Reachable | 1275 |
-| Ubuntu/Debian APT | Sindad Debian <https://ir.debian.sindad.cloud/debian> | Reachable | 1036 |
-| Go Proxy | Runflare <https://mirror-go.runflare.com> | Reachable | 1235 |
-| Cargo (Rust) | DevNeeds <https://cargo.devneeds.ir> | Unhealthy (HTTP 429) | 1683 |
-| Composer (PHP) | Runflare <https://mirror-composer.runflare.com> | Reachable | 1716 |
-| Docker Hub Mirrors | ArvanCloud <https://docker.arvancloud.ir> | Reachable | 2313 |
+| npm | Runflare <https://mirror-npm.runflare.com> | Reachable | 1030 |
+| PyPI | Runflare <https://mirror-pypi.runflare.com/simple> | Reachable | 989 |
+| Alpine APK | ArvanCloud <https://mirror.arvancloud.ir/alpine> | Reachable | 1544 |
+| Ubuntu/Debian APT | MobinHost Ubuntu <https://mirror.mobinhost.com/ubuntu> | Request failed | — |
+| Ubuntu/Debian APT | Sindad Debian <https://ir.debian.sindad.cloud/debian> | Reachable | 1034 |
+| Go Proxy | Runflare <https://mirror-go.runflare.com> | Reachable | 2513 |
+| Cargo (Rust) | DevNeeds <https://cargo.devneeds.ir> | Unhealthy (HTTP 429) | 1882 |
+| Composer (PHP) | Runflare <https://mirror-composer.runflare.com> | Reachable | 2211 |
+| Docker Hub Mirrors | ArvanCloud <https://docker.arvancloud.ir> | Reachable | 2270 |
 
 <!-- MIRRORS:END -->
 
